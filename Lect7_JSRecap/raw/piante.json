@@ -1,0 +1,62 @@
+[
+    {
+        "id": "abelia",
+        "nome": "Abelia",
+        "spiegazione": "L'Abelia è un cespuglio dalla prolungata fioritura ed è di facile coltivazione, è rustica e sa adattarsi a diverse situazioni. La possiamo mettere a dimora sia in giardino che in terrazzo perché si adatta a vivere anche in vasi e fioriere.",
+        "temperatura_min": -5,
+        "altezza_max": "100-120",
+        "origini": "asiatiche",
+        "n_piante": 4,
+        "evidenza": true
+    },
+    {
+        "id": "lavanda",
+        "nome": "Lavanda",
+        "spiegazione": "La Lavanda è un arbusto sempreverde dai fiori viola molto profumati. Ama il sole e i terreni asciutti, resiste bene alla siccità e attira api e farfalle.",
+        "temperatura_min": -15,
+        "altezza_max": "40-60",
+        "origini": "mediterranee",
+        "n_piante": 3,
+        "evidenza": false
+    },
+    {
+        "id": "erigeron",
+        "nome": "Erigeron",
+        "spiegazione": "L'Erigeron è una pianta perenne sempreverde appartenente alla famiglia delle Asteraceae, forma di cuscino compatto e graziosi capolini a forma di margherita. L'Erigeron è resistente alla siccità e attira le farfalle.",
+        "temperatura_min": -5,
+        "altezza_max": "20-40",
+        "origini": "americane",
+        "n_piante": 1,
+        "evidenza": true
+    },
+    {
+        "id": "salvia",
+        "nome": "Salvia",
+        "spiegazione": "La Salvia è una pianta aromatica perenne, usata in cucina e apprezzata per le sue foglie vellutate. Cresce bene in vaso e richiede poca acqua.",
+        "temperatura_min": -10,
+        "altezza_max": "50-70",
+        "origini": "mediterranee",
+        "n_piante": 0,
+        "evidenza": true
+    },
+    {
+        "id": "gaura",
+        "nome": "Gaura",
+        "spiegazione": "La Gaura è una perenne cespitosa molto resistente e necessita di poche cure. È ideale per abbellire il proprio giardino che decora con il suo aspetto elegante e colorato, è chiamata anche Fior di orchidea per i suoi fiori simili ad orchidee.",
+        "temperatura_min": -10,
+        "altezza_max": "10",
+        "origini": "americane",
+        "n_piante": 7,
+        "evidenza": true
+    },
+    {
+        "id": "rosmarino",
+        "nome": "Rosmarino",
+        "spiegazione": "Il Rosmarino è un arbusto aromatico sempreverde, rustico e longevo. Fiorisce in primavera con piccoli fiori azzurri ed è perfetto per siepi basse e bordure.",
+        "temperatura_min": -10,
+        "altezza_max": "80-150",
+        "origini": "mediterranee",
+        "n_piante": 0,
+        "evidenza": false
+    }
+]

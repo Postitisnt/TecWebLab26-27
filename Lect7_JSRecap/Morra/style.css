@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+button {
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 10px 20px;
+    margin-right: 10px;
+}
+
+.riquadro {
+    border: 2px solid lightgray;
+    border-radius: 10px;
+    padding: 0 20px;
+    margin: 20px 0;
+    width: 350px;
+}
+
+#risultato, #finale {
+    font-size: 22px;
+    font-weight: bold;
+}

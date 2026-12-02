@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: "Courier New", Courier, monospace;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* banner sopra, main sotto */
+}
+
+/* Banner: immagine che copre tutto lo sfondo, padding 110px sopra e sotto, 0 ai lati.
+   ATTENZIONE: durante l'esame questo link NON sarà utilizzabile (l'accesso a internet è bloccato) */
+.banner {
+    background-image: url("https://raw.githubusercontent.com/Postitisnt/TecWebLab26-27/refs/heads/main/Lect6_JSBasics_PT2/raw/eventi_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 110px 0;
+    color: white;
+}
+
+.elenco {
+    flex: 1;
+    background-color: lightgray;
+    padding: 30px 0 100px;
+    display: flex;
+    flex-direction: column; /* titolo ed eventi uno sotto l'altro */
+}
+
+/* Un evento: schermi stretti (Figura 2) -> i 4 blocchi uno sopra l'altro, centrati */
+.evento {
+    flex: 1; /* ogni evento si allunga per dividersi lo spazio libero del main */
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    margin: 20px 40px;
+    padding: 30px;
+}
+
+.evento h3 {
+    color: black;
+}
+
+/* Il titolo è un link, togliamo la sottolineatura di default */
+.evento a {
+    text-decoration: none;
+}
+
+/* "Acquista biglietti" -> un link che sembra un bottone */
+.bottone {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 4px;
+    background-color: black;
+    color: white;
+}
+
+.bottone:hover {
+    background-color: #444;
+}
+
+/* Gli schermi di almeno 992px (Figura 1) hanno i 4 blocchi affiancati, ognuno largo 1/4 */
+@media (min-width: 992px) {
+    .evento {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .evento > div {
+        flex: 1;   /* tutti i figli diretti dell'evento si dividono lo spazio in parti uguali */
+    }
+}

@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+.riquadro {
+    border: 2px solid lightgray;
+    border-radius: 10px;
+    padding: 0 20px 10px;
+    margin: 20px 0;
+    width: 450px;
+}
+
+button {
+    font-size: 18px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+#errore {
+    color: red;
+    font-weight: bold;
+}
+
+/* Password in carattere monospazio: tutte le lettere larghe uguali, più facile da leggere */
+#password, #cronologia {
+    font-family: "Courier New", monospace;
+    font-size: 20px;
+}

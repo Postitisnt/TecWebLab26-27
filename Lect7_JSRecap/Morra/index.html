@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <title>Morra</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="morra.js" defer></script>
+    </head>
+    <body>
+        <h1>Morra</h1>
+        <p>Il primo che arriva a 3 vittorie vince la partita.</p>
+
+        <!-- 
+        Le tre scelte del giocatore.
+            - class="scelta": il JS li prende tutti insieme con querySelectorAll(".scelta").
+            - data-scelta: attributo inventato da noi, il JS lo legge con dataset.scelta per 
+              sapere quale bottone è stato cliccato 
+        -->
+        <div>
+            <button type="button" class="scelta" data-scelta="Sasso">Sasso</button>
+            <button type="button" class="scelta" data-scelta="Carta">Carta</button>
+            <button type="button" class="scelta" data-scelta="Forbici">Forbici</button>
+        </div>
+
+        <!-- Il round appena giocato: gli span li riempie la funzione gioca() -->
+        <section class="riquadro">
+            <h2>Round</h2>
+            <p>La tua scelta: <span id="sceltaGiocatore">-</span></p>
+            <p>Il computer: <span id="sceltaComputer">-</span></p>
+            <p id="risultato"></p>   <!-- "Hai vinto!", "Hai perso!" o "Pareggio!" -->
+        </section>
+
+        <!-- Lo storico della partita: i numeri li aggiorna aggiornaStorico() -->
+        <section class="riquadro">
+            <h2>Storico</h2>
+            <p>Vittorie tue: <span id="vittorieGiocatore">0</span></p>
+            <p>Vittorie del computer: <span id="vittorieComputer">0</span></p>
+            <p>Pareggi: <span id="pareggi">0</span></p>
+        </section>
+
+        <!-- Vuoto finché qualcuno non arriva a 3 vittorie: lo riempie controllaFine() -->
+        <p id="finale"></p>
+    </body>
+</html>

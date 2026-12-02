@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <title>Generatore di password</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="password.js" defer></script>
+    </head>
+    <body>
+        <h1>Generatore di password</h1>
+
+        <!-- Opzioni: il JS legge la lunghezza con .value e le checkbox con .checked -->
+        <section class="riquadro">
+            <h2>Opzioni</h2>
+            <p>
+                <label for="lunghezza">Lunghezza (da 6 a 20):</label>
+                <input type="number" id="lunghezza" min="6" max="20" value="12">
+                <!-- Alternativa senza label (funziona uguale): 
+                 <p>Lunghezza (da 6 a 20): <input type="number" id="lunghezza" min="6" max="20" value="12"></p> -->
+
+                <!-- Con <label for="lunghezza"> il testo è collegato al campo: cliccandolo si va nel campo 
+                    e i lettori di schermo sanno cosa descrive.
+                    Senza label (<p>Lunghezza: <input ...></p>) funziona uguale anche per il JS, 
+                    ma il testo è una scritta qualunque, non collegata al campo -->
+            </p>
+            <!-- label intorno alla checkbox, perciò anche cliccando sul testo si spunta la casella -->
+            <p><label><input type="checkbox" id="maiuscole"> Lettere maiuscole</label></p>
+            <p><label><input type="checkbox" id="numeri"> Numeri</label></p>
+            <p><label><input type="checkbox" id="speciali"> Caratteri speciali (!@#$%^&*)</label></p>
+            <button type="button" id="genera">Genera Password</button>
+            <!-- <p> sotto vuoto se è tutto ok, sennò ci scrive il messaggio di errore la funzione valida() -->
+            <p id="errore"></p>
+        </section>
+
+        <!-- La password appena generata, scritta dalla funzione genera() -->
+        <section class="riquadro">
+            <h2>La tua password</h2>
+            <p id="password">-</p>
+        </section>
+
+        <!-- Cronologia -> aggiungiACronologia() aggiunge un <li> in fondo per ogni password generata -->
+        <section class="riquadro">
+            <h2>Cronologia</h2>
+            <ol id="cronologia"></ol>
+        </section>
+    </body>
+</html>
